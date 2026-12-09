@@ -1,13 +1,3 @@
-"""Tests for the translation pipeline.
-
-The online services are replaced by a small fake that behaves like the real
-endpoints (same request parameters, same reply format), so the tests run
-offline and check that VoxBridge sends the right language codes, keeps the
-whole text, reads the replies correctly and recovers from failures.
-
-    python -m unittest discover tests
-"""
-
 import os
 import sys
 import unittest
