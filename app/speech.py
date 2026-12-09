@@ -1,9 +1,4 @@
-"""Speech-to-text (Whisper) and text-to-speech (Coqui TTS).
-
-Both are optional. When a package is missing the server says so on
-/api/health and the page switches to the browser's own speech engines,
-so the prototype keeps working on a plain install.
-"""
+"""Speech-to-text (Whisper) and text-to-speech (Coqui TTS)."""
 
 import io
 import logging
