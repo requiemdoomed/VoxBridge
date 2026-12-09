@@ -1,5 +1,4 @@
 // VoxBridge: translation used when the page runs without a server
-// (GitHub Pages). Mirrors app/translator.py and app/detect.py.
 // Author: Swayam Shakya
 
 interface TranslationResult {
