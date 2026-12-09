@@ -1,10 +1,5 @@
 // VoxBridge front end
 // Author: Swayam Shakya
-//
-// Runs on its own in the browser (that's how the GitHub Pages build works):
-// browser speech recognition, browser voices and an online translation
-// service. When a main.py server is reachable it switches over to it for
-// Whisper, MarianMT / NLLB and Coqui, talking to it over a WebSocket.
 
 type Side = "a" | "b";
 
