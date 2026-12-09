@@ -1,11 +1,3 @@
-"""Small, dependency-free language guesser for typed text.
-
-Whisper reports the spoken language on its own. Typed text (and speech
-captured by the browser recogniser) has no such label, so this module
-makes a quick guess from the writing system first and, for Latin-script
-text, from a handful of very common words.
-"""
-
 import re
 
 _SCRIPTS = [
