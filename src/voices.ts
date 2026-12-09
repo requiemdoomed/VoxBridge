@@ -6,9 +6,6 @@
 //            every language VoxBridge supports, with regional accents
 //   device   voices installed in the browser / operating system
 //   server   Coqui TTS speakers, when main.py runs with Coqui installed
-//
-// "Auto" picks the best one that actually speaks the language, and if a
-// voice fails to play the next one is tried, so a line is never silent.
 
 interface VoiceOption {
   id: string;        // "auto" | "online:<tl>:<host>" | "device:<voiceURI>" | "server:<speaker>"
