@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# Sets up a virtual environment on first run, then starts VoxBridge.
 set -e
 cd "$(dirname "$0")"
 if [ ! -d .venv ]; then
