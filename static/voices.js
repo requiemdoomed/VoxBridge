@@ -1,16 +1,11 @@
 "use strict";
 // VoxBridge: text-to-speech.
 // Author: Swayam Shakya
-//
 // Three kinds of voice, offered per language:
 //   online   natural voices streamed from Google's speech endpoint; covers
 //            every language VoxBridge supports, with regional accents
 //   device   voices installed in the browser / operating system
 //   server   Coqui TTS speakers, when main.py runs with Coqui installed
-//
-// "Auto" picks the best one that actually speaks the language, and if a
-// voice fails to play the next one is tried, so a line is never silent.
-// [label, language code for the service, Google host that gives the accent]
 const ONLINE_VOICES = {
     en: [["US English", "en", "com"], ["British English", "en", "co.uk"], ["Australian English", "en", "com.au"],
         ["Indian English", "en", "co.in"], ["Canadian English", "en", "ca"]],
