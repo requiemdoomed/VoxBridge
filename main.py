@@ -2,8 +2,7 @@
 
 Serves the page in static/ and does the heavy lifting behind it:
 transcription, translation and (optionally) neural voices.
-
-    python main.py            # then open http://localhost:8000
+- python main.py, then open http://localhost:8000
 
 Author: Swayam Shakya
 """
