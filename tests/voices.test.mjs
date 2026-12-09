@@ -1,5 +1,3 @@
-// Tests for static/voices.js: every language must always have a voice.
-//   node --test tests/voices.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
