@@ -1,5 +1,5 @@
 @echo off
-REM Sets up a virtual environment on first run, then starts VoxBridge.
+REM 
 cd /d "%~dp0"
 if not exist .venv (
   python -m venv .venv
