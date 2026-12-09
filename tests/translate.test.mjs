@@ -1,6 +1,3 @@
-// Tests for static/translate.js, the translator the browser uses.
-// The online services are faked with the same request/reply format.
-//   node --test tests/
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
