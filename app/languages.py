@@ -1,9 +1,3 @@
-"""Language table shared by the speech, translation and voice modules.
-
-Each entry keeps the codes every backend expects, so the rest of the
-code only ever deals with the short ISO 639-1 code.
-"""
-
 # iso: (display name, NLLB-200 code, browser/BCP-47 locale)
 LANGUAGES = {
     "en": ("English", "eng_Latn", "en-US"),
