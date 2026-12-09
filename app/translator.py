@@ -10,7 +10,7 @@ Engines, in the order "auto" tries them (override with VOXBRIDGE_TRANSLATOR):
 
 Long text is split on sentence boundaries before it is sent anywhere, so
 nothing gets cut off, and the result is checked before it is returned.
-"""
+""" 
 
 import html
 import logging
