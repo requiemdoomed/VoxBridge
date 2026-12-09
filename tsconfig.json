@@ -9,4 +9,5 @@
     "skipLibCheck": true
   },
   "include": ["src"]
+  "include": []
 }
