@@ -1,8 +1,5 @@
-"use strict";
-// VoxBridge: translation used when the page runs without a server
-// (GitHub Pages). Mirrors app/translator.py and app/detect.py.
-// Author: Swayam Shakya
-const VB_SUPPORTED = new Set([
+"use strict"
+    const VB_SUPPORTED = new Set([
     "en", "es", "fr", "de", "it", "pt", "nl", "ru", "uk", "pl",
     "tr", "ar", "hi", "ne", "bn", "zh", "ja", "ko", "vi", "id",
 ]);
